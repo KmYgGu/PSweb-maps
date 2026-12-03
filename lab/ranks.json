@@ -1,0 +1,29 @@
+{
+ "v": 1,
+ "updated": "2026-12-03T16:29:53.143Z",
+ "chars": {
+  "mystic": [
+   {
+    "id": "mx7rt01j9c1315",
+    "char": "mystic",
+    "charVer": 1,
+    "nick": "100살",
+    "created": "2026-12-03T16:29:53.143Z",
+    "p": {
+     "evade": 5,
+     "prep": 9,
+     "stance": 7,
+     "gimmick": 0,
+     "wall": 4,
+     "follow": 4,
+     "gate": 6,
+     "band": 2,
+     "move": 0,
+     "approach": 3
+    },
+    "gens": 100,
+    "defends": 0
+   }
+  ]
+ }
+}
