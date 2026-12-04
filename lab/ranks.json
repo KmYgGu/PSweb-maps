@@ -1,8 +1,29 @@
 {
  "v": 1,
- "updated": "2026-12-03T16:29:53.143Z",
+ "updated": "2026-12-04T06:21:10.638Z",
  "chars": {
   "mystic": [
+   {
+    "id": "mx8li1rhd2e09c",
+    "char": "mystic",
+    "charVer": 1,
+    "nick": "고기가가가기고",
+    "created": "2026-12-04T06:21:10.638Z",
+    "p": {
+     "evade": 12,
+     "prep": 9,
+     "stance": 7,
+     "gimmick": 0,
+     "wall": 2,
+     "follow": 5,
+     "gate": 1,
+     "band": 2,
+     "move": 1,
+     "approach": 1
+    },
+    "gens": 200,
+    "defends": 0
+   },
    {
     "id": "mx7rt01j9c1315",
     "char": "mystic",
